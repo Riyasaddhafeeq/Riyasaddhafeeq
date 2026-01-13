@@ -1,16 +1,58 @@
-## Hi there 👋
+# 👋 Hi, I'm Riyasad Dhafiq
 
-<!--
-**Riyasaddhafeeq/Riyasaddhafeeq** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 **Grade 6 Student | Age 11**  
+📚 Interested in **Maths, Science, and ICT**
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🙋‍♂️ About Me
+Hello! My name is **Riyasad Dhafiq**.  
+I am an 11-year-old student studying in Grade 6.  
+I enjoy learning new things, especially Maths, Science, and ICT.
+
+---
+
+## 📘 Subjects I Like
+- Maths  
+- Science  
+- ICT  
+
+---
+
+## 🧠 Skills
+- Basic mathematics and problem solving  
+- Computer basics  
+- Learning ICT  
+- Reading and writing in English and Tamil  
+
+---
+
+## 🏆 Achievements
+- 🎓 Passed the **Grade 5 Scholarship Examination**  
+- 🏅 Sports achievements in school activities  
+- 📜 Obtained **Tamil Language Certificates**
+
+---
+
+## 🎮 Hobbies & Interests
+- Studying  
+- Playing sports  
+- Using computers  
+- Learning new skills  
+
+---
+
+## 🌐 Languages
+- English  
+- Tamil  
+
+---
+
+## 🎯 My Goals
+- Improve my maths skills  
+- Learn more about computers and technology  
+- Do well in my studies  
+
+---
+
+⭐ *Thank you for visiting my GitHub profile!*
