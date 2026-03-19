@@ -1,4 +1,4 @@
-# 👋 Hi, I'm Riyasad Dhafiq
+# 👋 Hi, I'm Riyasad Dhafeeq
 
 🎓 **Grade 6 Student | Age 11**  
 📚 Interested in **Maths, Science, and ICT**
